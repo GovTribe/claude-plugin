@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.1
+
+- Name the plugin GovTribe in its manifest again. Versions 1.2.1 and 1.3.0 called it "GovTribe Skills".
+- Keep the 1.3.0 skills, MCP endpoint, account permissions and other listing metadata unchanged.
+
 ## 1.3.0
 
 - Update the search guidance for GovTribe's Auto search mode, relevance ordering inside a date range, and solicitation attachments found from a notice's GovTribe ID.
