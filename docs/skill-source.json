@@ -1,10 +1,10 @@
 {
-  "release": "1.3.0",
-  "candidate_version": "1.3.0",
-  "proposed_release_version": "1.3.0",
+  "release": "1.3.1",
+  "candidate_version": "1.3.1",
+  "proposed_release_version": "1.3.1",
   "release_version_confirmed": true,
   "approval_status": "user-authorized integrity-only release; full acceptance ledger remains incomplete",
-  "archive_sha256": "e084b2c6cfefcc1768461918b5d1fbe2ea588a48a865e02e3c5399d9631b861f",
+  "archive_sha256": "381c0743d252398d14db737a0d2f5a90952fba216b91258e783bb886158808a6",
   "source_commit": "f5b79b0c41b5358031b06a3905405562cdad6a1f",
   "prepared_input_digest": "a9b1161cc138aaff61b7f422096db5a6032806b34fc120cc0ff6212f01f09f10",
   "distribution_workflow_digest": "c98d1a614468eb7e989ee01d7d3343e991dea0ecf950cd42f6bffd298a734c4a",
@@ -17,7 +17,7 @@
     "govtribe-pricing-data",
     "govtribe-proposal-workflows"
   ],
-  "package_display_name": "GovTribe Skills",
+  "package_display_name": "GovTribe",
   "files": {
     "skills/govtribe-capture-workflows/SKILL.md": "69a62c5bd393d60c6366b76086b717c6039fcc0a458de0ea9c27629fc9c6447e",
     "skills/govtribe-capture-workflows/references/conduct-bid-no-bid-review.md": "311530ec79788812c562adad7acd910a2a2fbf117458864c7dde356578e95120",

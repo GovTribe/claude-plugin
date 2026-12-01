@@ -1,6 +1,8 @@
 # Release provenance
 
-Claude 1.3.0 updates 1.2.1 with the current shared skill text.
+Claude 1.3.1 is 1.3.0 with the plugin's display name corrected to GovTribe. The
+skill files are unchanged from 1.3.0, which updated 1.2.1 with the current shared
+skill text.
 
 Web source: `f5b79b0c41b5358031b06a3905405562cdad6a1f`. Portable digest:
 `a9b1161cc138aaff61b7f422096db5a6032806b34fc120cc0ff6212f01f09f10`.
@@ -10,6 +12,11 @@ exactly. `skill-source.json` records their hashes. Twenty-seven files changed fr
 1.2.1; none were added or removed. The root manifest retains the repository's
 explicit skills declaration, Apache-2.0 license and directory listing fields. No
 skill adaptations were made here.
+
+The manifest names the plugin GovTribe. The generated candidate still labels the
+package "GovTribe Skills" in its manifest and in a hidden first-line comment of 39
+generated documentation references. This repository overrides the manifest name
+and leaves the comment as generated; the generator is being corrected separately.
 
 The Claude build leaves out the template library: the 15 Office template masters,
 their previews, the template catalog and the Python helpers. The template guides
