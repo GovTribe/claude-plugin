@@ -1,6 +1,6 @@
 # Release provenance
 
-Claude 1.3.2 is 1.3.1 with a contact data section added to the README. 1.3.1 was
+Claude 1.3.3 is 1.3.2 with GovTribe Inc. named as the plugin author in the manifest. 1.3.2 was 1.3.1 with a contact data section added to the README. 1.3.1 was
 1.3.0 with the plugin's display name corrected to GovTribe. The skill files are
 unchanged from 1.3.0, which updated 1.2.1 with the current shared skill text.
 

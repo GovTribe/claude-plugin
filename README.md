@@ -80,6 +80,6 @@ Some GovTribe tools return business contact details for people named in governme
 
 Do not include credentials or private account data in GitHub issues. The plugin is licensed under [Apache-2.0](LICENSE). GovTribe service access is subject to the [GovTribe Terms of Use](https://govtribe.com/docs/govtribe-user-guide/terms-of-use/).
 
-## Release 1.3.2
+## Release 1.3.3
 
-This release adds the contact data section above; its skills are the same as 1.3.0. It contains Market Intelligence (including Deep Dive), Capture, Pricing, Proposal Workflows, File Templates, GovCon Writing and GovTribe Docs. It refreshes the skill text for GovTribe's Auto search mode and aggregation controls. It ships no template files or scripts: the file template guides describe each document's structure, and Claude creates the file natively. See [release provenance](docs/provenance.md) for integrity checks and known limitations.
+This release names GovTribe Inc. as the plugin author; its skills are the same as 1.3.0. It contains Market Intelligence (including Deep Dive), Capture, Pricing, Proposal Workflows, File Templates, GovCon Writing and GovTribe Docs. It refreshes the skill text for GovTribe's Auto search mode and aggregation controls. It ships no template files or scripts: the file template guides describe each document's structure, and Claude creates the file natively. See [release provenance](docs/provenance.md) for integrity checks and known limitations.
